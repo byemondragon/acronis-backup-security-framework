@@ -95,7 +95,7 @@ A full Standard Operating Procedure (SOP) with a process flowchart accompanies t
 
 ## Scripts
 
-See [`/scripts`](./scripts) for the full PowerShell source.
+All five PowerShell scripts are in the root of this repository, numbered in deployment order.
 
 > Note: all scripts read secrets via NinjaOne secure script variables (`Ninja-Property-Get`) —> no credentials are hardcoded anywhere in this framework.
 
